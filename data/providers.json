@@ -12511,7 +12511,7 @@
       "deepseek/deepseek-v4-pro",
       "moonshotai/kimi-k2.6",
       "google/gemini-3.7-flash",
-      "google/gemini-3-flash"
+      "deepseek/deepseek-v4.1-flash"
     ],
     "env_variable": "MARTLLM_API_KEY",
     "openai_compatible": true,
